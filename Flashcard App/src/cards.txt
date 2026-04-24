@@ -1,0 +1,6 @@
+What is IT?|Information Technology
+What is OS?|Operating System
+A step-by-step process to solve a problem.|Algorithm
+A container used to store data (like numbers or text).|Variable
+The kind of data a variable holds (e.g., integer, string, boolean).|Data Type
+The rules that define how code must be written.|Syntax
